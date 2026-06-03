@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Calabrese | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top barra-colore p-0">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="principale.html">M.C. PORTFOLIO</a>
+            <div class="ms-auto d-flex">
+                <a class="nav-link px-3 link-custom" href="principale.html">1.Home</a>
+                <a class="nav-link px-3 link-custom" href="secondaria.html">2.Progetti</a>
+                <a class="nav-link px-3 link-custom" href="terza.html">3.Area personale</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero text-center pt-5 mt-5">
+        <div class="container py-5">
+            <div class="box-titolo">
+                <h1 class="titolo-principale">Behind the <span class="highlight">Algorithm</span></h1>
+                <div class="linea-decorativa"></div>
+                <p class="sottotitolo">Cybersecurity | Problem Solving | Innovation</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="container mt-5 mb-5">
+            <div class="row align-items-center box-bio-home p-4">
+                <div class="col-lg-7">
+                    <h3 class="titolo-card">Dati personali:</h3>
+                    <p>Nome: Maria</p>
+                    <p>Cognome: Calabrese</p>
+                    <p>Data di nascita: 30/10/2008</p>
+                    <p>Età: 17</p>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="img/io.webp" alt="Maria" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="container mt-5 mb-5"> 
+            <div class="row align-items-center box-bio-home p-4">
+                <div class="col-lg-7">
+                    <h3 class="titolo-card">Oltre il Codice</h3>
+                    <p>Navigo nel mondo dell'informatica con una convinzione: ogni riga di codice è un pezzo di un puzzle più grande. Frequento il quarto anno di Informatica, ma per me la programmazione non è solo studio, è una sfida costante che richiede tanto rigore quanto creatività.</p>
+                    <p>Dallo sviluppo software alla sicurezza informatica, mi muovo spinta da una curiosità che non si accontenta delle soluzioni ovvie. Sono una persona solare e credo nel confronto, ma quando c'è da risolvere un problema, porto con me la disciplina delle <strong>Olimpiadi</strong> e l'energia degli <strong>Hackathon</strong>.</p>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="img/intro.webp" class="img-profile-home" alt="intro" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="skill-box">
+                    <h5>Development</h5>
+                    <p>Java, Python 3 e C++ competitivo. Mi piace sporcarmi le mani anche con l'Assembly per capire cosa succede "sotto il cofano".</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="skill-box dark-mode">
+                    <h5>Cybersecurity</h5>
+                    <p>Partecipazione alle CyberTrials. Protezione dati e analisi delle minacce sono il mio pane quotidiano.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="skill-box">
+                    <h5>Web Design</h5>
+                    <p>Interfacce moderne con HTML/CSS e Bootstrap, condite con un po' di JS dinamico.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 mb-5 text-center">
+            <div class="col-md-3">
+                <div class="card-flip">OLIMPIADI INF.</div>
+                <div class="foto-box attivo">
+                    <img src="img/oli.webp" alt="Olimpiadi">
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card-flip">CYBER TRIALS</div>
+                <div class="foto-box attivo">
+                    <img src="img/cyT.webp" alt="Cyber Trials">
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card-flip">JAVA & PYTHON</div>
+                <div class="foto-box attivo">
+                    <img src="img/jP.webp" alt="Java & Python">
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card-flip">HACKATHON</div>
+                <div class="foto-box attivo">
+                    <img src="img/hackathon.webp" alt="Hackathon">
+                </div>
+            </div>
+        </div>
+
+        <section id="contatti" class="container my-5">
+            <div class="box-bio-home p-4">
+                <h3 class="titolo-card text-center mb-4">Mettiamoci in contatto</h3>
+                <p>Un mio recapito: maria.calabrese@marconibari.edu.it</p>
+                <form class="form-custom">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input type="text" id="nome" class="form-control mb-3 input-portfolio" placeholder="Il tuo Nome" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" id="email" class="form-control mb-3 input-portfolio" placeholder="La tua Email" required>
+                        </div>
+                        <div class="col-12">
+                            <textarea id="messaggio" class="form-control mb-3 input-portfolio" rows="4" placeholder="Messaggio" required></textarea>
+                        </div>
+                        <div class="col-12 text-center">
+                            <button type="submit" class="btn btn-invia">INVIA MESSAGGIO</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="piede-colore text-white py-1 text-center">
+        <p>© 2026 Maria Calabrese - 4^ IB Informatica</p>
+        <a href="#" class="link-top">↑ Torna in cima</a>
+    </footer>
+
+    <script>
+        const bottone = document.querySelector(".btn-invia");
+        const form = document.querySelector(".form-custom");
+
+        const messDiv = document.createElement("div");
+        form.appendChild(messDiv);
+
+        function invio(e) {
+            e.preventDefault(); // blocca il refresh
+
+            if (!form.reportValidity()) {
+                return;
+            }
+
+            const nome = document.getElementById("nome").value;
+            const email = document.getElementById("email").value;
+            const messaggio = document.getElementById("messaggio").value;
+
+            messDiv.innerHTML = `
+                <h5>Riepilogo dati inseriti:</h5>
+                <p><strong>Nome:</strong> ${nome}</p>
+                <p><strong>Email:</strong> ${email}</p>
+                <p><strong>Messaggio:</strong> ${messaggio}</p>
+            `;
+        }
+
+    bottone.addEventListener("click", invio);
+    </script>
+</body>
+</html>
